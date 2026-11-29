@@ -65,7 +65,7 @@ d.rectangle([bx + 102, by + 78, bx + 124, by + 100], fill=(255, 255, 255), outli
 d.line([(bx + 75, by - 2), (bx + 65, by - 22), (bx + 78, by - 34), (bx + 70, by - 52)], fill=RED, width=4)
 d.polygon([(bx + 70, by - 58), (bx + 92, by - 26), (bx + 82, by - 6), (bx + 58, by - 6), (bx + 52, by - 26)], fill=(230, 90, 20))
 d.polygon([(bx + 70, by - 34), (bx + 82, by - 14), (bx + 76, by - 4), (bx + 62, by - 4), (bx + 58, by - 14)], fill=(245, 200, 40))
-d.text((bx + 75, 384), "KUNAR", font=SANS_B(24), fill=NAVY, anchor="ma")
+d.text((bx + 75, 332), "KUNAR", font=SANS_B(24), fill=NAVY, anchor="ma")
 
 x = 48
 y = 158
